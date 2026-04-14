@@ -13,12 +13,19 @@ public class Czytelnik {
         this.id = id;
     }
     public void wypozyczKsiazke(Ksiazka k){
-        this.listaWypozyczonycgKsiazek.add(k);
-        k.wypozycz();
+
+        if(k.wypozycz()){
+            this.listaWypozyczonycgKsiazek.add(k);
+        }
+
     }
     public void oddajKsiazke(Ksiazka k){
-        this.listaWypozyczonycgKsiazek.remove(k);
-        k.zwroc();
+
+        if(this.listaWypozyczonycgKsiazek.contains(k)){
+            this.listaWypozyczonycgKsiazek.remove(k);
+            k.zwroc();
+        }
+
     }
     public void wyswietlWypozyczoneKsiazki(){
         for(int i =0; i< this.listaWypozyczonycgKsiazek.size();i++){

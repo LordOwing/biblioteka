@@ -40,13 +40,14 @@ public class Ksiazka {
     public boolean getCzyDostepna() {
         return czyDostepna;
     }
-    public void wypozycz(){
+    public boolean wypozycz(){
         if(this.czyDostepna==false){
             System.out.println("Ta książka jest już wypożyczona");
-            return;
+            return false;
         }
         this.czyDostepna = false;
         System.out.println("Książka wypożyczona");
+        return true;
     }
     public void zwroc(){
         if(this.czyDostepna==true){
