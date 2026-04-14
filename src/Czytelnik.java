@@ -4,7 +4,7 @@ public class Czytelnik {
     String imie;
     String nazwisko;
     int id;
-    ArrayList<Ksiazka> listaWypozyczonycgKsiazek;
+    ArrayList<Ksiazka> listaWypozyczonycgKsiazek = new ArrayList<Ksiazka>();
     Czytelnik(String imie,
     String nazwisko,
     int id){
@@ -20,7 +20,7 @@ public class Czytelnik {
         this.listaWypozyczonycgKsiazek.remove(k);
         k.zwroc();
     }
-    public void wyswietlWypozyczone(){
+    public void wyswietlWypozyczoneKsiazki(){
         for(int i =0; i< this.listaWypozyczonycgKsiazek.size();i++){
             System.out.println(this.listaWypozyczonycgKsiazek.get(i));
         }

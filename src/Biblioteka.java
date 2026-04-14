@@ -1,8 +1,8 @@
 import java.util.ArrayList;
 
 public class Biblioteka {
-    ArrayList<Ksiazka> listaKsiazek;
-    ArrayList<Czytelnik> listaCzytelnikow;
+    ArrayList<Ksiazka> listaKsiazek = new ArrayList<Ksiazka>();
+    ArrayList<Czytelnik> listaCzytelnikow = new ArrayList<Czytelnik>();
     public void dodajKsiazke(Ksiazka k){
         this.listaKsiazek.add(k);
     }
@@ -12,7 +12,7 @@ public class Biblioteka {
     }
     public Ksiazka znajdzKsiazke(String tytul){
         for(int i=0; i<this.listaKsiazek.size(); i++){
-            if(this.listaKsiazek.get(i).tytul==tytul){
+            if(this.listaKsiazek.get(i).tytul.equals(tytul)){
                 return  this.listaKsiazek.get(i);
             }
         }

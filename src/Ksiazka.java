@@ -46,6 +46,7 @@ public class Ksiazka {
             return;
         }
         this.czyDostepna = false;
+        System.out.println("Książka wypożyczona");
     }
     public void zwroc(){
         if(this.czyDostepna==true){
@@ -53,6 +54,7 @@ public class Ksiazka {
             return;
         }
         this.czyDostepna = true;
+        System.out.println("Książka zwrócona");
     }
 
     @Override
